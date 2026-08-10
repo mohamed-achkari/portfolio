@@ -1,0 +1,1408 @@
+# Mohamed Achkari Begdouri — Complete Portfolio Context
+
+## Personal & Academic Profile
+
+**Name:** Mohamed Achkari Begdouri
+**Country:** Morocco
+**Primary cities:** Tétouan / Tangier
+
+**Field:** Software Engineering / Computer Science
+
+Currently pursuing a **Master’s degree in Software Quality** at the Faculty of Sciences of Tétouan, Université Abdelmalek Essaâdi.
+
+Professional positioning should emphasize **Software Engineer**, rather than “student engineer.”
+
+The portfolio should present Mohamed primarily as an engineer, builder, problem solver and entrepreneur who is interested in creating complete technological systems rather than limiting himself to a single specialization such as frontend development.
+
+His main technical interests are located around the intersection of:
+
+* Software Engineering
+* Full-Stack Development
+* Backend Engineering
+* System Architecture
+* Cloud Infrastructure
+* Networking
+* Artificial Intelligence
+* Automation
+* SaaS
+* Business Technology
+* Privacy-focused systems
+
+---
+
+# Professional Identity
+
+Mohamed is a software engineer interested in building complete digital products and systems.
+
+His work often involves several layers of a product at once:
+
+* Understanding the underlying problem
+* Designing the solution
+* Planning the architecture
+* Developing the frontend
+* Developing backend services
+* Designing APIs
+* Managing databases
+* Implementing authentication
+* Deploying applications
+* Managing cloud/server infrastructure
+* Improving business workflows
+* Integrating AI when it provides real value
+
+He prefers solving meaningful operational or technical problems instead of using technologies simply because they are fashionable.
+
+His general engineering approach can be summarized as:
+
+**Understand the problem → design the system → build the solution → deploy it → improve it.**
+
+---
+
+# Golden Sweet
+
+Golden Sweet is one of Mohamed's main real-world client projects.
+
+Golden Sweet is a dietary and healthy pastry business based in Tétouan, Morocco.
+
+The company focuses on healthier pastry products suitable for different dietary requirements and lifestyles.
+
+Its product positioning includes categories such as:
+
+* Sugar-free products
+* Gluten-free products
+* Keto products
+* Vegan products
+* Healthy pastry
+* Products adapted to specific nutritional lifestyles
+
+Mohamed previously developed the business's website.
+
+The project included several aspects beyond simply building a visual website.
+
+## Website Features
+
+The website includes or has involved:
+
+* Product presentation
+* Dietary product categories
+* Arabic support
+* English support
+* Internationalization
+* Search engine optimization
+* Google Maps integration
+* WhatsApp integration
+* Business information
+* Customer-oriented navigation
+* Product discovery
+* B2B information
+* Franchising-related content
+* Administrative or back-office functionality
+
+Technologies and infrastructure discussed or used around the project include:
+
+* Node.js
+* Express
+* JavaScript
+* Web application development
+* Vercel
+* Server hosting
+* i18n / multilingual JSON-based content
+* SEO configuration
+
+The project has evolved beyond website development into continuous technical collaboration.
+
+Mohamed has also handled areas such as:
+
+* Hosting
+* Infrastructure
+* Maintenance
+* Website monitoring
+* Contracts
+* Technical ownership
+* Source-code ownership
+* Project pricing
+* Server costs
+* Client communication
+
+This makes Golden Sweet valuable as a portfolio case study because it demonstrates the complete lifecycle of working with a real business.
+
+---
+
+# Golden Sweet AI Assistant Project
+
+A newer project for Golden Sweet involves integrating an AI-powered assistant directly into the website.
+
+The objective is to help customers identify products that are more appropriate for their dietary needs.
+
+Customers could ask questions about:
+
+* Which dietary category is appropriate for them
+* Which products fit their diet
+* Which products fit a specific lifestyle
+* Which products fit a nutritional objective
+* Which category fits their health or dietary restrictions
+* Which products are compatible with specific food preferences
+
+Instead of forcing users to manually browse every category, the assistant would help guide them toward relevant options.
+
+Potential system responsibilities include:
+
+* Understanding natural-language customer questions
+* Matching queries with product information
+* Understanding dietary categories
+* Searching a structured product knowledge base
+* Recommending appropriate product categories
+* Recommending relevant products
+* Providing explanations for recommendations
+* Integrating directly into the existing website interface
+
+The project represents the evolution from a traditional website into an **AI-assisted digital customer experience**.
+
+---
+
+# coWorkflow
+
+coWorkflow is a modern SaaS-style web application project.
+
+It demonstrates Mohamed's ability to work with a broad production-oriented full-stack technology stack.
+
+## Technologies
+
+The stack includes:
+
+* Next.js
+* React
+* TypeScript
+* Tailwind CSS
+* Radix UI
+* Framer Motion
+* Next.js API routes
+* PostgreSQL
+* Drizzle ORM
+* Passport.js
+* Supabase
+* TanStack Query
+* React Hook Form
+* Zod
+* Recharts
+* Cloudflare R2
+* Cron jobs
+* Vercel
+
+The project involves modern application-development concepts such as:
+
+* Component-based frontend development
+* Type-safe application development
+* Authentication
+* Database architecture
+* API development
+* Server-side application logic
+* State and data management
+* Form validation
+* Data visualization
+* Cloud file storage
+* Scheduled background operations
+* Production deployment
+
+coWorkflow is one of Mohamed's stronger examples of modern full-stack software engineering.
+
+---
+
+# Decentralized VPN / DVPN Research Project
+
+Mohamed has worked extensively on the architecture and design of a decentralized privacy-focused VPN system.
+
+The project explores whether internet traffic can be routed through a decentralized network while reducing the amount of trust required in individual nodes.
+
+The architecture focuses heavily on:
+
+* Privacy
+* Distributed trust
+* Multi-hop routing
+* Decentralized networking
+* Traffic analysis resistance
+* Node selection
+* Exit-node architecture
+* Routing performance
+* Network reputation systems
+
+## Core Architecture
+
+Instead of sending traffic through one traditional centralized VPN server, traffic can travel through several independent nodes.
+
+The network aims to prevent a single participant from easily knowing both:
+
+* The original user
+* The final internet destination
+
+This creates a form of distributed trust.
+
+---
+
+# Dynamic Route Construction
+
+One of the important architectural decisions developed for the project was avoiding a model where the client constructs and knows the entire route in advance.
+
+Instead, the route can be constructed progressively.
+
+The basic concept is:
+
+1. The client sends traffic to the first node.
+2. The client indicates the desired number of hops.
+3. A hop counter is included.
+4. Each node selects the next suitable node.
+5. The counter decreases as traffic moves through the network.
+6. When the target number of hops is reached, the final node becomes the exit node.
+
+This means the client does not necessarily determine or know every intermediary node in the route.
+
+---
+
+# Node Selection
+
+The project explores selecting suitable nodes using measurable network characteristics.
+
+Possible metrics include:
+
+* Download bandwidth
+* Upload bandwidth
+* Network latency
+* Node reputation
+* Reliability
+* Availability
+
+The goal is to balance privacy with practical network performance.
+
+---
+
+# Fake Traffic and Traffic Obfuscation
+
+Another area explored in the DVPN research is generating additional network traffic.
+
+Potential objectives include:
+
+* Making traffic patterns harder to analyze
+* Preventing observers from easily correlating incoming and outgoing packets
+* Mixing traffic from multiple users
+* Making exit traffic harder to associate with one origin
+
+The system has also explored concepts such as duplicating traffic across several exits or generating standardized patterns to make individual users less distinguishable.
+
+---
+
+# Exit Node Problem
+
+A significant part of the research concerns exit nodes.
+
+Exit nodes are the nodes that finally connect to the public internet.
+
+This introduces questions around:
+
+* Legal responsibility
+* Abuse
+* Logging
+* Network reputation
+* Illegal traffic
+* Node operator risk
+* Blocking
+* VPN detection
+* Trust
+
+The project has compared these challenges with systems such as Tor and examined how decentralized networks could distribute exit responsibility.
+
+---
+
+# Network Fingerprinting
+
+The research also considers whether traffic patterns or client behavior could create identifiable fingerprints.
+
+Areas considered include:
+
+* Duplicate traffic
+* Browser fingerprints
+* Standardized network behavior
+* Traffic correlation
+* Packet timing
+* Exit-node patterns
+
+The long-term objective is to make individual users harder to distinguish from other network participants.
+
+---
+
+# DVPN Testing Environment
+
+Because development and testing are being performed with limited physical hardware, Mohamed has explored creating simulated decentralized networks locally.
+
+The approach includes:
+
+* Docker
+* Debian containers
+* Multiple simulated nodes
+* Virtual networking
+* Local node communication
+
+Each Docker container can represent a separate network node.
+
+This makes it possible to test:
+
+* Routing
+* Peer discovery
+* Multi-hop traffic
+* Node communication
+* Exit behavior
+* Performance
+* Dynamic route selection
+
+without requiring many physical machines.
+
+---
+
+# Online Code Editor / Code Execution Platform
+
+Mohamed has worked on an online programming environment capable of running code in multiple programming languages.
+
+The architecture combines:
+
+**Frontend:** Next.js
+**Backend:** Spring Boot
+
+Supported languages include:
+
+* Python
+* Java
+* C
+* C++
+
+The platform uses Docker to execute submitted code inside isolated environments.
+
+---
+
+# Containerized Execution
+
+Programs are executed inside temporary Docker containers.
+
+This helps isolate submitted code from the host environment.
+
+Concepts implemented or explored include:
+
+* Temporary containers
+* Code compilation
+* Code execution
+* Execution timeouts
+* Standard input
+* Standard output
+* Language-specific environments
+* Container cleanup
+* Security isolation
+
+Example environments include:
+
+* Python Docker images
+* Java compilation/runtime environments
+* GCC environments for C
+* G++ environments for C++
+
+Containers can be automatically removed after execution.
+
+---
+
+# Execution API
+
+The backend exposes endpoints that accept source code and execution information.
+
+A typical workflow is:
+
+1. User writes code in the frontend editor.
+2. Code is sent to the backend.
+3. Backend identifies the selected programming language.
+4. A Docker container is started.
+5. Code is compiled when necessary.
+6. The program executes.
+7. Output is captured.
+8. Output is returned through the API.
+9. The temporary container is removed.
+
+The system has also explored test-case execution functionality.
+
+This project demonstrates experience in:
+
+* Backend architecture
+* Docker
+* APIs
+* Process execution
+* Sandboxing
+* Multi-language systems
+* Security constraints
+* Full-stack development
+
+---
+
+# Falcon Wings
+
+Falcon Wings is another real-business web project.
+
+The company operates in the custom-printing space in Tangier.
+
+Mohamed has worked on improving and developing its website.
+
+Areas worked on include:
+
+* Website interface
+* Brand integration
+* Official logo implementation
+* Gallery
+* WhatsApp contact functionality
+* Navigation
+* Services
+* Customer journey
+* Process explanation
+* Website structure
+* Design improvements
+* Responsive presentation
+
+The project provides another example of adapting software and interface decisions to an actual business rather than building only academic demonstrations.
+
+---
+
+# Software Engineering Skills
+
+Mohamed has experience with a broad set of software-engineering technologies.
+
+## Frontend Development
+
+Technologies include:
+
+* HTML
+* CSS
+* JavaScript
+* TypeScript
+* React
+* Next.js
+* Tailwind CSS
+* Radix UI
+* Framer Motion
+
+Areas of experience include:
+
+* Responsive interfaces
+* Component architecture
+* Modern UI development
+* Forms
+* State management
+* Data fetching
+* Client/server interaction
+* Animations
+* Dashboard interfaces
+* Business websites
+* SaaS interfaces
+
+---
+
+# Backend Development
+
+Technologies include:
+
+* Node.js
+* Express
+* Java
+* Spring Boot
+* Next.js API routes
+
+Experience includes:
+
+* REST API development
+* Server-side logic
+* Authentication
+* Database interaction
+* Request validation
+* Application architecture
+* API integrations
+* Business logic
+* File handling
+
+---
+
+# Java Ecosystem
+
+Academic and project experience includes:
+
+* Java
+* Spring Boot
+* JEE
+* JPA
+* Hibernate
+* JDBC
+* Servlets
+* JSP
+
+This provides knowledge of traditional enterprise Java systems in addition to modern JavaScript/TypeScript development.
+
+---
+
+# Databases
+
+Database experience includes:
+
+* PostgreSQL
+* MongoDB
+* SQL
+* Supabase
+* Drizzle ORM
+
+Areas of experience include:
+
+* Schema design
+* Queries
+* ORM usage
+* Application/database integration
+* Relational databases
+* Document databases
+* Cloud-hosted databases
+
+---
+
+# Cloud & Infrastructure
+
+Mohamed has worked with cloud and deployment technologies including:
+
+* Vercel
+* Supabase
+* Cloudflare R2
+* Server hosting
+* Docker
+* Cron jobs
+* Cloud infrastructure
+
+He has also completed **AWS Academy Cloud Foundations**.
+
+AWS concepts studied include:
+
+* IAM
+* EC2
+* VPC
+* Cloud infrastructure
+* Cloud networking
+* Access management
+
+---
+
+# Docker
+
+Docker is used in multiple areas of Mohamed's work.
+
+Examples include:
+
+* Code execution isolation
+* Development environments
+* DVPN node simulation
+* Service deployment
+* Testing distributed systems
+
+This gives Docker a meaningful role in the portfolio rather than listing it only as an isolated technology.
+
+---
+
+# Networking
+
+Mohamed has studied computer networking and worked with concepts such as:
+
+* TCP/IP
+* Routing
+* VLANs
+* Trunking
+* NAT
+* PAT
+* Network interfaces
+* Cisco networking
+* Network architecture
+* Virtual networks
+
+These foundations directly support the more advanced DVPN research.
+
+---
+
+# Artificial Intelligence
+
+Mohamed has academic and practical exposure to artificial intelligence.
+
+Areas include:
+
+* Machine learning
+* Reinforcement learning
+* Text mining
+* Large language models
+* AI assistants
+* Semantic search
+* AI application integration
+* AI deployment concepts
+* Model hosting infrastructure
+
+His strongest current interest is not necessarily building foundation models from scratch, but rather understanding how AI can be integrated into useful software systems.
+
+Examples include:
+
+* AI assistants
+* Business recommendation systems
+* Semantic product discovery
+* Automated workflows
+* Intelligent search
+* LLM-powered applications
+
+---
+
+# LLM Infrastructure Interest
+
+Mohamed actively researches the infrastructure required to run large language models.
+
+Topics explored include:
+
+* Parameter counts
+* GPU requirements
+* RAM requirements
+* Quantization
+* Cloud inference
+* Local inference
+* Server costs
+* Open-source models
+* Hosted models
+* Cost/performance trade-offs
+
+This reflects interest in both AI application development and the infrastructure required to operate those applications.
+
+---
+
+# Machine Learning
+
+Academic work has included areas such as:
+
+* Machine learning fundamentals
+* Classification
+* Dataset processing
+* Reinforcement learning
+* Text mining
+
+Specific practical work has included machine-learning exercises using datasets such as handwritten digits.
+
+---
+
+# Software Quality
+
+Mohamed's Master's degree focuses on Software Quality.
+
+This adds an important dimension to his engineering profile.
+
+His education involves thinking beyond simply making software function.
+
+Relevant themes include:
+
+* Software architecture
+* Maintainability
+* Validation
+* Reliability
+* Testing
+* Structured development
+* System quality
+* Engineering practices
+
+This complements his practical development experience.
+
+---
+
+# Data Engineering / Data Warehousing
+
+Academic experience includes data warehousing concepts such as:
+
+* Fact tables
+* Dimensions
+* Data warehouse schemas
+* ETL
+* Data validation
+* Data transformation
+* Data visualization
+* Business intelligence concepts
+
+This provides additional understanding of data-oriented systems.
+
+---
+
+# Information Systems
+
+Mohamed has experience thinking about software from a business information-system perspective.
+
+This includes:
+
+* Business workflows
+* Internal applications
+* Administrative systems
+* Dashboards
+* Data management
+* Automation
+* Reporting
+* Customer systems
+
+He is particularly interested in replacing inefficient manual processes with software systems.
+
+---
+
+# Real-Business Problem Solving
+
+One recurring aspect of Mohamed's work is researching businesses before proposing technology.
+
+Rather than starting with:
+
+"What software could I sell?"
+
+the approach is closer to:
+
+"Where is this company losing time, money, productivity or customers?"
+
+He has investigated businesses by examining publicly available information such as:
+
+* Websites
+* Reviews
+* Social media
+* Customer feedback
+* Job posts
+* Booking systems
+* Ordering processes
+* Communication channels
+* Digital tools
+* Customer complaints
+* Competitors
+* Operational workflows
+
+The objective is to identify problems that could realistically be solved through technology.
+
+Potential solutions considered include:
+
+* Custom web applications
+* Mobile applications
+* Internal systems
+* Dashboards
+* Workflow automation
+* AI assistants
+* Customer-service automation
+* Booking systems
+* Reporting tools
+
+This provides a consulting-oriented dimension to his engineering work.
+
+---
+
+# Leadership — InfoM4th Computer Science Club
+
+Mohamed has served as **President of the InfoM4th Computer Science Club** at the Faculty of Sciences of Tétouan during the 2025–2026 academic year.
+
+The role involved significant responsibilities beyond technical work.
+
+Responsibilities included:
+
+* Team leadership
+* Event organization
+* University coordination
+* External communication
+* Sponsor communication
+* Speaker coordination
+* Budget discussions
+* Planning
+* Administrative communication
+* Program development
+
+---
+
+# InfoM4th Activities
+
+Events and initiatives organized or supported during this period include:
+
+## Telecom Tech Talk Series
+
+Topics included:
+
+* 5G
+* Artificial Intelligence in Telecommunications
+
+Guest speaker:
+
+**Mohamed Salama — Etisalat Egypt**
+
+---
+
+# Git & GitHub Workshop
+
+A practical workshop covering Git and GitHub collaboration.
+
+Speaker:
+
+**Massine Mouha**
+
+The initiative supported students in learning modern software-development collaboration tools.
+
+---
+
+# Code Collaboration Program
+
+A collaborative programming initiative opened to students from the Faculty of Sciences of Tétouan and Université Abdelmalek Essaâdi.
+
+The program aimed to encourage:
+
+* Collaboration
+* Project building
+* GitHub usage
+* Practical development
+* Potential final-year project opportunities
+
+---
+
+# National CTF
+
+The club participated in cybersecurity-related activities including a national Capture The Flag event.
+
+The club later announced a **first-place result**.
+
+---
+
+# Entrepreneurship Conference
+
+A conference titled:
+
+**From Freelancer to Entrepreneur**
+
+was organized with speakers including:
+
+* Zakaria Hatimi
+* Brahim Meftah
+
+The event involved:
+
+* Speaker coordination
+* Sponsorship
+* Event logistics
+* Budget management
+* Student engagement
+
+Sponsors included businesses such as Golden Sweet and NextSpark.
+
+---
+
+# Graduation Activities
+
+Mohamed has also participated in organizing graduation-related activities at the Faculty of Sciences of Tétouan.
+
+This required communication with:
+
+* Faculty administration
+* Professors
+* Student teams
+* Event organizers
+
+---
+
+# Leadership Skills
+
+The club experience demonstrates skills in:
+
+* Leadership
+* Team management
+* Public communication
+* Event management
+* Negotiation
+* Administration
+* Partnerships
+* Sponsorship
+* Planning
+* Problem solving
+
+This experience can be included selectively depending on whether the portfolio should emphasize engineering exclusively or present a broader professional profile.
+
+---
+
+# AWS Academy Cloud Foundations
+
+Mohamed successfully completed **AWS Academy Cloud Foundations**.
+
+Topics covered include:
+
+* Cloud computing concepts
+* AWS infrastructure
+* Identity and Access Management
+* EC2
+* VPC
+* Networking
+* Cloud security
+* Cloud architecture
+
+This can be presented under certifications or education.
+
+---
+
+# Computer Science Education
+
+Areas studied across Mohamed's Computer Science education include:
+
+* Algorithms
+* Programming
+* Databases
+* Networks
+* Software engineering
+* Java enterprise development
+* Machine learning
+* Reinforcement learning
+* Text mining
+* Cloud computing
+* Operations research
+* Data warehousing
+* Mobile development
+* Distributed systems
+* Web development
+
+---
+
+# Development Philosophy
+
+Mohamed generally prefers working on systems that have a clear purpose.
+
+A portfolio should communicate that technologies are tools rather than the final objective.
+
+Projects should therefore not be presented only as:
+
+"Built using Next.js, Java and PostgreSQL."
+
+Instead, the presentation should first communicate:
+
+* What problem existed
+* Why the problem mattered
+* What solution was designed
+* How the solution works
+* What engineering decisions were made
+* What technologies enabled the solution
+* What was learned or achieved
+
+The technology stack should support the story rather than replace it.
+
+---
+
+# Preferred Project Presentation
+
+A strong structure for each portfolio project is:
+
+## 1. Problem
+
+Explain what problem or opportunity existed.
+
+## 2. Context
+
+Explain who the system was designed for and the environment around it.
+
+## 3. Solution
+
+Describe the system Mohamed designed.
+
+## 4. Architecture
+
+Explain the main technical components.
+
+## 5. Engineering Challenges
+
+Describe difficult technical or product decisions.
+
+## 6. Technologies
+
+Present the stack.
+
+## 7. Result
+
+Explain what the final system achieved.
+
+## 8. Lessons
+
+Highlight important engineering insights where appropriate.
+
+---
+
+# Professional Strengths
+
+Based on his projects and working style, Mohamed's professional strengths include:
+
+* Systems thinking
+* Problem solving
+* Full-stack development
+* Backend architecture
+* Product thinking
+* Business understanding
+* Technical curiosity
+* Fast learning
+* Research
+* Experimentation
+* Independent project development
+* Infrastructure awareness
+* Client communication
+* Technical decision-making
+* Leadership
+
+---
+
+# Engineering Style
+
+Mohamed tends to move between several levels of abstraction.
+
+He can think about:
+
+* UI details
+* Application architecture
+* Backend services
+* Database structure
+* Networking
+* Infrastructure
+* Deployment
+* User experience
+* Business workflows
+* Product strategy
+
+This makes his profile broader than that of a developer who specializes only in implementing isolated features.
+
+---
+
+# Professional Direction
+
+Potential professional positioning includes:
+
+* Software Engineer
+* Full-Stack Engineer
+* Backend Engineer
+* Product-Focused Engineer
+* AI Application Engineer
+* Solutions Engineer
+* SaaS Builder
+* Technology Entrepreneur
+* Systems Engineer
+
+The portfolio should avoid positioning Mohamed primarily as a frontend developer.
+
+A better emphasis is:
+
+**Building complete software systems.**
+
+---
+
+# Portfolio Positioning
+
+A possible central identity for the portfolio is:
+
+**Software Engineer building digital products, intelligent systems and scalable software solutions.**
+
+Another option:
+
+**Software Engineer focused on turning complex problems into practical digital systems.**
+
+Another:
+
+**I design and build software systems — from modern web applications and backend infrastructure to AI-powered tools and experimental network architectures.**
+
+---
+
+# Important Portfolio Themes
+
+The portfolio should communicate several recurring themes.
+
+## Builder
+
+Mohamed builds real systems rather than only studying technologies.
+
+## Engineer
+
+Projects involve architecture, infrastructure, databases and technical decisions rather than only visual interfaces.
+
+## Problem Solver
+
+Solutions begin with understanding the problem.
+
+## Researcher Mindset
+
+Projects such as the DVPN demonstrate willingness to investigate difficult technical questions.
+
+## Product Thinking
+
+Technical decisions are connected to users and business objectives.
+
+## Entrepreneurial Thinking
+
+Mohamed considers value, pricing, clients, operations and practical adoption alongside engineering.
+
+## Continuous Learning
+
+His projects frequently require learning new tools, technologies and technical domains.
+
+---
+
+# Visual Portfolio Preferences
+
+The portfolio should look modern, refined and intentional.
+
+Preferred characteristics include:
+
+* Clean visual hierarchy
+* Strong typography
+* Modern UI
+* Premium aesthetic
+* Minimal clutter
+* High-quality animations
+* Smooth transitions
+* Dark interface when appropriate
+* Restrained use of glass effects
+* Strong contrast
+* Clear content structure
+* Excellent spacing
+* Responsive design
+
+Avoid:
+
+* Generic AI-generated portfolio layouts
+* Excessive gradients
+* Excessive glow
+* Futuristic visual clichés
+* Too many cards
+* Neon cyberpunk styling
+* Unnecessary 3D elements
+* Over-animation
+* Huge walls of text
+* Generic developer illustrations
+* Excessive technology logos
+
+The portfolio should feel like it belongs to a serious software engineer rather than looking like a premade developer template.
+
+---
+
+# Content Style
+
+Portfolio copy should be:
+
+* Concise
+* Confident
+* Technical when necessary
+* Clear
+* Professional
+* Human
+* Specific
+
+Avoid exaggerated claims such as:
+
+* "World-class engineer"
+* "Revolutionary developer"
+* "Tech visionary"
+* "Coding genius"
+* "Master of all technologies"
+
+The work should demonstrate capability instead.
+
+---
+
+# Hero Section Direction
+
+The first screen should immediately communicate three things:
+
+1. Mohamed is a software engineer.
+2. He builds complete systems.
+3. His projects span software, AI, infrastructure and technical experimentation.
+
+Possible headline:
+
+**Software Engineer building systems that solve real problems.**
+
+Possible supporting text:
+
+**I design and build full-stack products, backend systems, AI-powered tools and experimental network architectures — from idea to deployment.**
+
+Possible calls to action:
+
+* View Projects
+* About Me
+* Contact
+
+---
+
+# Recommended Main Portfolio Sections
+
+## Hero
+
+Short introduction and positioning.
+
+## Selected Work
+
+Highlight the strongest projects.
+
+Recommended priority:
+
+1. Golden Sweet
+2. coWorkflow
+3. Decentralized VPN Research
+4. Online Code Execution Platform
+5. Falcon Wings
+
+## About
+
+Explain Mohamed's engineering philosophy and background.
+
+## Technical Skills
+
+Organize technologies by category rather than presenting one huge logo wall.
+
+Suggested categories:
+
+* Frontend
+* Backend
+* Databases
+* Infrastructure
+* Cloud
+* AI / ML
+* Networking
+
+## Experience
+
+Include professional and client work.
+
+## Research / Experiments
+
+Useful for the DVPN and other advanced technical exploration.
+
+## Education
+
+Master's in Software Quality and related academic background.
+
+## Certifications
+
+AWS Academy Cloud Foundations.
+
+## Leadership
+
+InfoM4th presidency if relevant to the chosen portfolio positioning.
+
+## Contact
+
+Simple, professional and direct.
+
+---
+
+# Technologies
+
+## Languages
+
+* JavaScript
+* TypeScript
+* Java
+* Python
+* C
+* C++
+* SQL
+* HTML
+* CSS
+
+## Frontend
+
+* React
+* Next.js
+* Tailwind CSS
+* Radix UI
+* Framer Motion
+
+## Backend
+
+* Node.js
+* Express
+* Spring Boot
+* Next.js API Routes
+* Java EE
+
+## Java Technologies
+
+* JPA
+* Hibernate
+* JDBC
+* Servlets
+* JSP
+
+## Databases
+
+* PostgreSQL
+* MongoDB
+* Supabase
+* SQL
+
+## ORM / Data Tools
+
+* Drizzle ORM
+
+## Application Libraries
+
+* TanStack Query
+* React Hook Form
+* Zod
+* Recharts
+
+## Infrastructure
+
+* Docker
+* Vercel
+* Cloudflare R2
+* Cron jobs
+
+## Cloud
+
+* AWS
+* EC2
+* IAM
+* VPC
+* Supabase
+
+## Networking
+
+* Routing
+* VLAN
+* Trunking
+* NAT
+* PAT
+* Cisco networking
+* Virtual networking
+
+## AI
+
+* Machine learning
+* Reinforcement learning
+* Text mining
+* LLM integration
+* AI assistants
+* Semantic search
+* AI infrastructure concepts
+
+---
+
+# General Instruction for an AI Building the Portfolio
+
+The portfolio should not simply dump all of the information above onto a website.
+
+Use this document as context.
+
+Select the most relevant information and transform it into a coherent professional narrative.
+
+The central image should be:
+
+**Mohamed Achkari Begdouri is a software engineer who enjoys understanding difficult problems and turning them into complete working systems.**
+
+His strongest differentiator is the breadth of systems he works on:
+
+* Real business applications
+* SaaS
+* Full-stack systems
+* Backend services
+* Cloud infrastructure
+* Containerized execution
+* AI integrations
+* Networking
+* Privacy architecture
+* Research-oriented technical projects
+
+Projects should receive substantially more visual and narrative emphasis than a generic skills section.
+
+The website should demonstrate engineering ability through the projects themselves.
+
+Avoid making the portfolio look like a résumé converted directly into HTML.
+
+Instead, create something that feels like the digital identity of an engineer who **designs, builds, experiments and solves problems.**
